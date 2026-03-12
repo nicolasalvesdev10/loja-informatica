@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="ptBR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de informática</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="info-header"> <!--div para informações da loja-->
+                <div class="opening-hours">
+                    <p><span>Seg-Sex:</span> 9:00 - 17:30</p>
+                </div>
+                <div class="our-adress">
+                    <p>Visite nossa loja no endereço Rua Elefantes, 123 ou <span>Entre em contato conosco</span></p>
+                </div>
+                <div class="store-contacts"><!--div "pai", será dividia em 2 partes (contatos e ícones)-->
+                    <div class="cellphones">
+                        <p>Telefone: (XX) 99999 - 9999</p>
+                    </div>
+                    <div class="social-icons">
+                        <img src="./assets/assets/facebook.svg" alt="Facebook">
+                        <img src="./assets/assets/instagram.svg" alt="Instagram">
+                    </div>
+                </div>
+            </div>
+            <div class="navigation-header"> <!--Inicio da segunda parte do cabeçalho-->
+                <div class="logo">
+                    <a href="index.html"><img src="./assets/assets/letra-n-branca.svg" style="max-width: 70px; padding:35px;"
+                        alt="Logo letra 'N'"></a> <!--Style usado para ajustar img-->
+                </div>
+                <nav class="menu">
+                    <ul>
+                        <li><a href="#cpus">CPUs</a></li>
+                        <li><a href="#notebooks">Notebooks</a></li>
+                        <li><a href="#monitors">Monitores</a></li>
+                        <li><a href="#contact">Entre em contato</a></li>
+                    </ul>
+                </nav>
+                <div class="action-icons">
+                    <img src="./assets/assets/search.svg" alt="Busca" class="search">
+                    <div class="cart">
+                        <a href="cart.html">
+                            <img src="./assets/assets/cart.svg" alt="carrinho de produtos">
+                            <p class="items-cart">0</p>
+                        </a>
+                    </div>
+                    <div class="mobile-menu-icon">&#9776;</div> <!--Menu "sanduíche"-->
+                </div>
+            </div>
+    </header>
+    <section id="banner">
+        <div class="container">
+            <img src="assets/assets/banner1.svg" alt="banner black friday">
+        </div>
+    </section>
+    <section id="new-products">
+        <div class="container">
+            <div class="header-new-products">
+                <h1>Novos produtos</h1>
+                <a href="#">Veja todos os produtos</a>
+            </div>
+            <div class="general-content-card-products">
+                <div class="card-new-products">
+                    <div class="stock">
+                        <img src="./assets/assets/available.svg" alt="Estoque disponível" />
+                        <p class="in-stock">Em estoque</p>
+                    </div>
+                    <img src="./assets/assets/new-products/produto-1.svg" alt="Produto 1" class="img-product" />
+                    <div class="product-review">
+                        <div class="stars">
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/empty-star.svg" alt="Avaliação Produto" />
+                        </div>
+                        <p>Comentários (4)</p>
+                    </div>
+                    <div class="content-footer-product">
+                        <div class="info-product">
+                            <h3>Produto 1 com característica Y, Z e X</h3>
+                            <p class="old-price">R$ 599.00</p>
+                            <p class="new-price">R$ 499.00</p>
+                        </div>
+                        <div class="add-cart">
+                            <div class="actions-cart">
+                                <span class="decrease-quantity">-</span>
+                                <span class="number-quantity">0</span>
+                                <span class="increase-quantity">+</span>
+                            </div>
+                            <img src="./assets/assets/cart.svg" alt="Carrinho de produtos" class="confirm-add-cart" />
+                        </div>
+                    </div>
+                </div>
+                <div class="card-new-products">
+                    <div class="stock">
+                        <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível" />
+                        <p class="out-stock">Indisponível</p>
+                    </div>
+                    <img src="./assets/assets/new-products/produto-2.svg" alt="Produto 2" class="img-product" />
+                    <div class="product-review">
+                        <div class="stars">
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/empty-star.svg" alt="Avaliação Produto" />
+                        </div>
+                        <p>Comentários (4)</p>
+                    </div>
+                    <div class="content-footer-product">
+                        <div class="info-product">
+                            <h3>Produto 2 com característica Y, Z e X</h3>
+                            <p class="old-price">R$ 599.00</p>
+                            <p class="new-price">R$ 499.00</p>
+                        </div>
+                        <div class="add-cart">
+                            <div class="actions-cart">
+                                <span class="decrease-quantity">-</span>
+                                <span class="number-quantity">0</span>
+                                <span class="increase-quantity">+</span>
+                            </div>
+                            <img src="./assets/assets/cart.svg" alt="Carrinho de produtos" class="confirm-add-cart" />
+                        </div>
+                    </div>
+                </div>
+                <div class="card-new-products">
+                    <div class="stock">
+                        <img src="./assets/assets/available.svg" alt="Estoque disponível" />
+                        <p class="in-stock">Em estoque</p>
+                    </div>
+                    <img src="./assets/assets/new-products/produto-3.svg" alt="Produto 3" class="img-product" />
+                    <div class="product-review">
+                        <div class="stars">
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/empty-star.svg" alt="Avaliação Produto" />
+                        </div>
+                        <p>Comentários (4)</p>
+                    </div>
+                    <div class="content-footer-product">
+                        <div class="info-product">
+                            <h3>Produto 3 com característica Y, Z e X</h3>
+                            <p class="old-price">R$ 599.00</p>
+                            <p class="new-price">R$ 499.00</p>
+                        </div>
+                        <div class="add-cart">
+                            <div class="actions-cart">
+                                <span class="decrease-quantity">-</span>
+                                <span class="number-quantity">0</span>
+                                <span class="increase-quantity">+</span>
+                            </div>
+                            <img src="./assets/assets/cart.svg" alt="Carrinho de produtos" class="confirm-add-cart" />
+                        </div>
+                    </div>
+                </div>
+                <div class="card-new-products">
+                    <div class="stock">
+                        <img src="./assets/assets/available.svg" alt="Estoque disponível" />
+                        <p class="in-stock">Em estoque</p>
+                    </div>
+                    <img src="./assets/assets/new-products/produto-4.svg" alt="Produto 4" class="img-product" />
+                    <div class="product-review">
+                        <div class="stars">
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/empty-star.svg" alt="Avaliação Produto" />
+                        </div>
+                        <p>Comentários (4)</p>
+                    </div>
+                    <div class="content-footer-product">
+                        <div class="info-product">
+                            <h3>Produto 4 com característica Y, Z e X</h3>
+                            <p class="old-price">R$ 599.00</p>
+                            <p class="new-price">R$ 499.00</p>
+                        </div>
+                        <div class="add-cart">
+                            <div class="actions-cart">
+                                <span class="decrease-quantity">-</span>
+                                <span class="number-quantity">0</span>
+                                <span class="increase-quantity">+</span>
+                            </div>
+                            <img src="./assets/assets/cart.svg" alt="Carrinho de produtos" class="confirm-add-cart" />
+                        </div>
+                    </div>
+                </div>
+                <div class="card-new-products">
+                    <div class="stock">
+                        <img src="./assets/assets/available.svg" alt="Estoque disponível" />
+                        <p class="in-stock">Em estoque</p>
+                    </div>
+                    <img src="./assets/assets/new-products/produto-5.svg" alt="Produto 5" class="img-product" />
+                    <div class="product-review">
+                        <div class="stars">
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/empty-star.svg" alt="Avaliação Produto" />
+                        </div>
+                        <p>Comentários (4)</p>
+                    </div>
+                    <div class="content-footer-product">
+                        <div class="info-product">
+                            <h3>Produto 5 com característica Y, Z e X</h3>
+                            <p class="old-price">R$ 599.00</p>
+                            <p class="new-price">R$ 499.00</p>
+                        </div>
+                        <div class="add-cart">
+                            <div class="actions-cart">
+                                <span class="decrease-quantity">-</span>
+                                <span class="number-quantity">0</span>
+                                <span class="increase-quantity">+</span>
+                            </div>
+                            <img src="./assets/assets/cart.svg" alt="Carrinho de produtos" class="confirm-add-cart" />
+                        </div>
+                    </div>
+                </div>
+                <div class="card-new-products">
+                    <div class="stock">
+                        <img src="./assets/assets/available.svg" alt="Estoque disponível" />
+                        <p class="in-stock">Em estoque</p>
+                    </div>
+                    <img src="./assets/assets/new-products/produto-6.svg" alt="Produto 6" class="img-product" />
+                    <div class="product-review">
+                        <div class="stars">
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/filled-star.svg" alt="Avaliação Produto" />
+                            <img src="./assets/assets/empty-star.svg" alt="Avaliação Produto" />
+                        </div>
+                        <p>Comentários (4)</p>
+                    </div>
+                    <div class="content-footer-product">
+                        <div class="info-product">
+                            <h3>Produto 6 com característica Y, Z e X</h3>
+                            <p class="old-price">R$ 599.00</p>
+                            <p class="new-price">R$ 499.00</p>
+                        </div>
+                        <div class="add-cart">
+                            <div class="actions-cart">
+                                <span class="decrease-quantity">-</span>
+                                <span class="number-quantity">0</span>
+                                <span class="increase-quantity">+</span>
+                            </div>
+                            <img src="./assets/assets/cart.svg" alt="Carrinho de produtos Code Start"
+                                class="confirm-add-cart" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Seção de filtro - notebook-->
+
+    <section id="notebooks" class="products-nico">
+        <div class="container">
+            <div class="product-content">
+                <h3 class="title-section-products">Notebooks</h3>
+                <nav class="product-filter-brands">
+                    <ul>
+                        <li class="product-brand-active" data-brand="Todos" data-products-type="notebook">Todos</li>
+                        <!--O data-brand vai ajudar o "filtro a selecionar algo"-->
+                        <li data-brand="marcaX" data-products-type="notebook">Marca X</li>
+                        <li data-brand="marcaY" data-products-type="notebook">Marca Y</li>
+                        <li data-brand="marcaZ" data-products-type="notebook">Marca Z</li>
+                    </ul>
+                </nav>
+                <div class=notebook-products>
+                    <div class="product-cover">
+                        <img src="./assets/assets-segunda-aula-projeto-informatica/notebook-products/notebook-cover.svg"
+                            alt="notebooks">
+                    </div>
+                    <div class="general-content-card-products">
+                        <div class="card-new-products" data-brand="marcaX" data-products-type="notebook">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/notebook-products/notebook-1.png"
+                                alt="notebook 1" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 7 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaX" data-products-type="notebook">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/notebook-products/notebook-2.png"
+                                alt="notebook 2" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 8 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaY" data-products-type="notebook">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/notebook-products/notebook-3.png"
+                                alt="notebook 3" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 9 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaY" data-products-type="notebook">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/notebook-products/notebook-4.png"
+                                alt="notebook 4" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 10 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaZ" data-products-type="notebook">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/notebook-products/notebook-5.png"
+                                alt="notebook 5" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 11 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Seção de filtro - cpu-->
+
+    <section id="cpus" class="products-nico">
+        <div class="container">
+            <div class="product-content">
+                <h3 class="title-section-products">CPUs</h3>
+                <nav class="product-filter-brands">
+                    <ul>
+                        <li class="product-brand-active" data-brand="Todos" data-products-type="cpu">Todos</li>
+                        <!--O data-brand vai ajudar o "filtro a selecionar algo"-->
+                        <li data-brand="marcaX" data-products-type="cpu">Marca X</li>
+                        <li data-brand="marcaY" data-products-type="cpu">Marca Y</li>
+                        <li data-brand="marcaZ" data-products-type="cpu">Marca Z</li>
+                    </ul>
+                </nav>
+                <div class=cpu-products>
+                    <div class="product-cover">
+                        <img src="./assets/assets-segunda-aula-projeto-informatica/cpu-products/cpu-cover.svg"
+                            alt="CPUs">
+                    </div>
+                    <div class="general-content-card-products">
+                        <div class="card-new-products" data-brand="marcaX" data-products-type="cpu">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/cpu-products/cpu-1.png"
+                                alt="CPU 1" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 12 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaX" data-products-type="cpu">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/cpu-products/cpu-2.png"
+                                alt="CPU 2" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 13 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaY" data-products-type="cpu">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/cpu-products/cpu-3.png"
+                                alt="CPU 3" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 14 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaY" data-products-type="cpu">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/cpu-products/cpu-4.png"
+                                alt="CPU 4" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 15 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaZ" data-products-type="cpu">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/cpu-products/cpu-5.png"
+                                alt="CPU 5" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 16 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="monitors">
+        <div class="container">
+            <div class="product-content">
+                <h3 class="title-section-products">Monitores</h3>
+                <div class="monitor-products">
+                    <div class="product-cover">
+                        <img src="./assets/assets-segunda-aula-projeto-informatica/monitor-products/monitor-cover.png"
+                            alt="Monitores">
+                    </div>
+                    <div class="general-content-card-products">
+                        <div class="card-new-products" data-brand="marcaX" data-products-type="cpu">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/monitor-products/monitor-1.png"
+                                alt="Monitor 1" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="content-footer-product">
+                                <div class="info-product">
+                                    <h3>Título do dispositivo 17 - Característica X, Y e Z</h3>
+                                    <div class="old-price">R$ 599.00</div>
+                                    <div class="new-price">R$ 499.00</div>
+                                </div>
+                                <div class="add-cart">
+                                    <div class="actions-cart">
+                                        <span class="decrease-quantity">-</span>
+                                        <span class="number-quantity">0</span>
+                                        <span class="increase-quantity">+</span>
+                                    </div>
+                                    <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaX" data-products-type="cpu">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/monitor-products/monitor-2.png"
+                                alt="Monitor 2" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 18 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaY" data-products-type="cpu">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/monitor-products/monitor-3.png"
+                                alt="Monitor 3" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 19 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaY" data-products-type="cpu">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/monitor-products/monitor-4.png"
+                                alt="Monitor 4" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 20 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                        <div class="card-new-products" data-brand="marcaZ" data-products-type="cpu">
+                            <div class="stock">
+                                <img src="./assets/assets/out-stock.svg" alt="Estoque indisponível">
+                                <p class="out-stock">Indisponível</p>
+                            </div>
+                            <img src="./assets/assets-segunda-aula-projeto-informatica/monitor-products/monitor-5.png"
+                                alt="Monitor 5" class="img-product">
+                            <div class="product-review">
+                                <div class="stars">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/filled-star.svg" alt="avaliação produto">
+                                    <img src="./assets/assets/empty-star.svg" alt="avaliação produto">
+                                </div>
+                                <p>Comentários (4)</p>
+                            </div>
+                            <div class="info-product">
+                                <h3>Título do dispositivo 21 - Característica X, Y e Z</h3>
+                                <div class="old-price">R$ 599.00</div>
+                                <div class="new-price">R$ 499.00</div>
+                            </div>
+                            <div class="add-cart">
+                                <div class="actions-cart">
+                                    <span class="decrease-quantity">-</span>
+                                    <span class="number-quantity">0</span>
+                                    <span class="increase-quantity">+</span>
+                                </div>
+                                <img src="assets/assets/cart.svg" alt="Carrinho de produtos">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Patrocinadores-->
+
+    <section id="sponsors">
+        <div class="container">
+            <div class="content-sponsors">
+                <div class="slider-sponsors">
+                    <img src="assets/assets-segunda-aula-projeto-informatica/sponsors/sponsor-1.svg"
+                        alt="Patrocinador 1">
+                    <img src="assets/assets-segunda-aula-projeto-informatica/sponsors/sponsor-2.svg"
+                        alt="Patrocinador 2">
+                    <img src="assets/assets-segunda-aula-projeto-informatica/sponsors/sponsor-3.svg"
+                        alt="Patrocinador 3">
+                    <img src="assets/assets-segunda-aula-projeto-informatica/sponsors/sponsor-4.svg"
+                        alt="Patrocinador 4">
+                    <img src="assets/assets-segunda-aula-projeto-informatica/sponsors/sponsor-5.svg"
+                        alt="Patrocinador 5">
+                    <img src="assets/assets-segunda-aula-projeto-informatica/sponsors/sponsor-6.svg"
+                        alt="Patrocinador 6">
+                    <img src="assets/assets-segunda-aula-projeto-informatica/sponsors/sponsor-7.svg"
+                        alt="Patrocinador 7">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <div class="content-testimonial">
+                <div class="testimonial" data-slide="1">
+                    <p>Minha experiência na XYZ Informática foi excelente! Estava precisando de um upgrade urgente no
+                        meu setup e o atendimento foi nota dez. Além de tirarem todas as minhas dúvidas técnicas, a
+                        entrega foi super rápida e o produto chegou impecável.</p>
+                    <div class="name-testimonial">
+                        <p>Chico Bento</p>
+                    </div>
+                </div>
+                <div class="testimonial" data-slide="2">
+                    <p>Pesquisei em várias lojas, mas a XYZ Informática cobriu o preço da concorrência e ainda me deu um
+                        desconto no frete. O notebook que comprei é incrível e chegou antes do prazo.</p>
+                    <div class="name-testimonial">
+                        <p>Clebinho pneu</p>
+                    </div>
+                </div>
+                <div class="testimonial" data-slide="3">
+                    <p>Comprar hardware pela internet sempre me dá um pouco de receio, mas a equipe da XYZ passou muita
+                        confiança. O site é seguro, recebi o código de rastreio na hora e a placa de vídeo veio muito
+                        bem embalada. Experiência nota mil!</p>
+                    <div class="name-testimonial">
+                        <p>Paulo mecânico</p>
+                    </div>
+                </div>
+                <div class="testimonial" data-slide="4">
+                    <p>O que mais me impressionou na XYZ Informática foi o pós-venda. Tive uma dúvida na instalação da
+                        memória RAM e o suporte me ajudou via chat em poucos minutos. Serviço profissional que faz toda
+                        a diferença!</p>
+                    <div class="name-testimonial">
+                        <p>Sócratis</p>
+                    </div>
+                </div>
+                <div class="controls-testimonial">
+                    <span class="active-testimonial" data-slide="1"></span>
+                    <span data-slide="2"></span>
+                    <span data-slide="3"></span>
+                    <span data-slide="4"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quality">
+        <div class="container">
+            <div class="info-quality">
+                <div class="card-quality">
+                    <img src="./assets/assets-atualizados-aula-3/assets/support.svg" alt="Suporte">
+                    <h1>Suporte</h1>
+                    <h2>Nosso suporte funciona de Segunda a Sexta de 09h às 17h30</h2>
+                </div>
+                <div class="card-quality">
+                    <img src="./assets/assets-atualizados-aula-3/assets/guarantee.svg" alt="Garantia">
+                    <h1>Garantia</h1>
+                    <h2>Nossa garantia cobre defeitos de equipamento por 1 ano</h2>
+                </div>
+                <div class="card-quality">
+                    <img src="./assets/assets-atualizados-aula-3/assets/best-price.svg" alt="Melhor preço">
+                    <h1>Melhor preço</h1>
+                    <h2>Nosso suporte funciona de Segunda a Sexta de 09h às 17h30</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+<section id="contact">
+        <div class="container">
+            <div class="general-content-form">
+             <div class="intern-content-form">
+                <form>
+                    <div class="titles-form">
+                        <h1>Entre em contato</h1>
+                        <p>Se você tiver qualquer dúvida, você pode ligar para a nossa loja ou enviar uma mensagem no formulário de contato abaixo!</p>
+                    </div>
+                    <div class="info-content-form">
+                        <div class="line-form">
+                            <div class="group-form">
+                                <label>Nome<span>*</span></label>
+                                <input type="text" id="name" placeholder="Nome"/>
+                            </div>
+                            <div class="group-form">
+                                <label>Assunto<span>*</span></label>
+                                <input type="text" id="subject" placeholder="Assunto"/>
+                            </div>
+                        </div>
+                        <div class="line-form">
+                            <div class="group-form">
+                                <label>Telefone<span>*</span></label>
+                                <input type="text" id="cellphone" placeholder="Telefone"/>
+                            </div>
+                            <div class="group-form">
+                                <label>E-mail<span>*</span></label>
+                                <input type="email" id="mail" placeholder="E-mail"/>
+                            </div>
+                        </div>
+                        <div class="group-form">
+                            <label>Mensagem<span>*</span></label>
+                            <textarea id="message" placeholder="Escreva toda a sua dúvida"></textarea>
+                        </div>
+                    </div>
+                    <input type="submit" value="Enviar"/>
+                </form>
+                <p id="loading" style="display:none;">Carregando...</p>
+                <p id="sucess-message" style="display:none;">Mensagem enviada com sucesso</p>
+                <p id="error-message" style="display:none;">Erro ao enviar mensagem. Envie um e-mail para contato@nicolas</p>
+             </div>
+                <div class="infos-contact">
+                    <div class="line-contact-info">
+                        <img src="./assets/assets-atualizados-aula-3/assets/address-icon.svg" alt="Endereço"/>
+                        <div class="text-contact-info">
+                            <h3>Endereço</h3>
+                            <h4>Rua Elefantes, 123</h4>
+                        </div>
+                    </div>
+                    <div class="line-contact-info">
+                        <img src="./assets/assets-atualizados-aula-3/assets/cel-icon.svg" alt="Telefone"/>
+                        <div class="text-contact-info">
+                            <h3>Telefone</h3>
+                            <h4>(XX) 9999 - 9999</h4>
+                        </div>
+                    </div>
+                    <div class="line-contact-info">
+                        <img src="./assets/assets-atualizados-aula-3/assets/time-icon.svg" alt="Horario"/>
+                        <div class="text-contact-info">
+                            <h3>Horário</h3>
+                            <h4>Segunda - Sexta: 9:00 - 17:30</h4>
+                        </div>
+                    </div>
+                    <div class="line-contact-info">
+                        <img src="./assets/assets-atualizados-aula-3/assets/mail-icon.svg" alt="Email"/>
+                        <div class="text-contact-info">
+                            <h3>E-mail</h3>
+                            <h4>contato@nicolas.com</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<footer>
+    <div class="container">
+        <div class="newsletter-footer">
+            <div class="titles-newsletter">
+                <h1>Assine nossa newsletter</h1>
+                <h2>Fique por dentro das melhores ofertas da loja</h2>
+            </div>
+            <div class="input-form-newsletter">
+                <input type="text" id="newsletter-email" placeholder="Digite seu e-mail" class="input-newsletter">
+                <input type="submit" value="Enviar">
+            </div>
+        </div>
+        <div class="infos-footer">
+            <div class="card-footer">
+                <span>Endereço</span>
+                <p>Rua Elefantes, 123</p>
+                <p>Telefone: <a href="#">(XX) 9999-9999</a></p>
+                <p>Horário: Segunda a Sexta: 9:00 - 17h30</p>
+                <p>Email: <a href="mailto:contato@nicolas.com">contato@nicolas.com</a></p>
+
+            </div>
+        </div>
+
+        <div class="additional-infos-footer">
+            <div class="social-icons-footer">
+                <img src="./assets/assets-atualizados-aula-3/assets/footer/facebook.svg" alt="Facebook">
+                <img src="./assets/assets-atualizados-aula-3/assets/footer/instagram.svg" alt="Instagram">
+            </div>
+            <div class="credit-cards-accepted">
+                <img src="./assets/assets-atualizados-aula-3/assets/footer/visa.svg" alt="Visa">
+                <img src="./assets/assets-atualizados-aula-3/assets/footer/maestro.svg" alt="Maestro">
+                <img src="./assets/assets-atualizados-aula-3/assets/footer/paypal.svg" alt="Paypal">
+                <img src="./assets/assets-atualizados-aula-3/assets/footer/discover.svg" alt="Discover">
+                <img src="./assets/assets-atualizados-aula-3/assets/footer/american-express.svg" alt="American Express">
+            </div>
+
+            <div class="copy">
+                <span>Copyright &copy; 2026 XYZ Informática</span>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
